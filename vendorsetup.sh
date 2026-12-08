@@ -38,7 +38,7 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 	export DEVICE_PATH=device/realme/reatoll
 	export LC_ALL="C.UTF-8"
  	export ALLOW_MISSING_DEPENDENCIES=true
- 	
+
  	#OFR build settings & info
 	export FOX_USE_TWRP_RECOVERY_IMAGE_BUILDER=1
 	export OF_NO_TREBLE_COMPATIBILITY_CHECK=1
@@ -62,12 +62,12 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 	export FOX_USE_SED_BINARY=1
 	export OF_ENABLE_LPTOOLS=1
 	export FOX_USE_NANO_EDITOR=1
-	
+
 	#OFR patches
 	export OF_PATCH_AVB20=1
 	export OF_KEEP_DM_VERITY_FORCED_ENCRYPTION=1
 	export OF_NO_ADDITIONAL_MIUI_PROPS_CHECK=1
-	
+
 	#OTA
 	export OF_FIX_OTA_UPDATE_MANUAL_FLASH_ERROR=1
 	export OF_OTA_BACKUP_STOCK_BOOT_IMAGE=1
@@ -85,6 +85,17 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 	export OF_HIDE_NOTCH=1
 	export FOX_ENABLE_APP_MANAGER=1
 	export FOX_CUSTOM_FOLDER_FOR_SETTINGS="/custom"
+
+        # notch / screen (1080x2400, 20:9 -> 20*120 = 2400)
+        export OF_SCREEN_H=2400
+        export OF_STATUS_H=80
+        export OF_STATUS_INDENT_LEFT=48
+        export OF_STATUS_INDENT_RIGHT=48
+        export OF_CLOCK_POS=1
+
+        # build info
+        export OF_MAINTAINER="aminfauzi"
+        export FOX_MAINTAINER_PATCH_VERSION="01"
 
 	lunch twrp_$FDEVICE-eng
 	# let's see what are our build VARs
