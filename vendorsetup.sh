@@ -32,8 +32,8 @@ local chkdev=$(echo "$BASH_SOURCE" | grep -w $FDEVICE)
 
 if [ -z "$1" -a -z "$FOX_BUILD_DEVICE" ]; then
    fox_get_target_device
-fi
 
+fi
 if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 	export DEVICE_PATH=device/realme/reatoll
 	export LC_ALL="C.UTF-8"
