@@ -90,7 +90,7 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 
         # build info
         export OF_MAINTAINER="aminfauzi"
-        export FOX_MAINTAINER_PATCH_VERSION="01"
+        export FOX_MAINTAINER_PATCH_VERSION="1"
 
 	lunch twrp_$FDEVICE-eng
 	# let's see what are our build VARs
