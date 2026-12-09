@@ -49,4 +49,6 @@ PRODUCT_PACKAGES += \
     qcom_decrypt_fbe
 
 TARGET_USE_CUSTOM_LUN_FILE_PATH := "/config/usb_gadget/g1/functions/mass_storage.0/lun.%d/file"
+
 #
+PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
