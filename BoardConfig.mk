@@ -16,6 +16,8 @@
 # limitations under the License.
 #
 
+DEVICE_PATH := device/realme/reatoll
+
 # Architecture
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-2a
@@ -167,5 +169,5 @@ TW_CUSTOM_CPU_TEMP_PATH := "/sys/devices/virtual/thermal/thermal_zone4/temp"
 
 # Other flags
 TW_EXCLUDE_APEX := true
-TARGET_SUPPORTS_64_BIT_APPS := false
-#
+
+TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
